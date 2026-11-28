@@ -1,4 +1,4 @@
-# embassy-hcsr04
+# hazard3-hcsr04
 
 [![Crates.io](https://img.shields.io/crates/v/embassy-hcsr04.svg)](https://crates.io/crates/embassy-hcsr04)
 [![Documentation](https://img.shields.io/docsrs/hazard3-hcsr04/latest.svg)](https://docs.rs/embassy-hcsr04)
