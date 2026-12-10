@@ -2,16 +2,16 @@
 
 [package]
 edition      = "2024"
-name         = "hazard3-hcsr04"
+name         = "hasard-hcsr04"
 version      = "0.2.0"
 authors      = ["Jorge Andre Castro <georgeandrec@gmail.com>"]
-description  = "Async no_std driver for the HC-SR04P ultrasonic distance sensor, based on hazard3."
-documentation = "https://docs.rs/hazard3-hcsr04"
+description  = "Async no_std driver for the HC-SR04P ultrasonic distance sensor, based on hasard."
+documentation = "https://docs.rs/hasard-hcsr04"
 readme       = "README.md"
-keywords     = ["hazard3", "hcsr04", "sonar", "no-std", "embedded"]
+keywords     = ["hasard", "hcsr04", "sonar", "no-std", "embedded"]
 categories   = ["embedded", "no-std", "hardware-support"]
 license = "MIT OR Apache-2.0"
-repository   = "https://github.com/jorgeandrecastro/hazard3-hcsr04"
+repository   = "https://github.com/jorgeandrecastro/hasard-hcsr04"
 build        = false
 autolib      = false
 autobins     = false
@@ -20,15 +20,15 @@ autotests    = false
 autobenches  = false
 
 [lib]
-name = "hazard3_hcsr04"
+name = "hasard_hcsr04"
 path = "src/lib.rs"
 
 [features]
 default = []
 defmt = ["dep:defmt"]
 
-[dependencies.hazard3-time]
-version = "0.3"
+[dependencies.hasard-time]
+version = "0.5"
 
 [dependencies.embedded-hal]
 version = "1.0"

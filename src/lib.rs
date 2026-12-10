@@ -1,6 +1,6 @@
 // Copyright (C) 2026 Jorge Andre Castro
 
-//! # hazard3-hcsr04
+//! # hasard-hcsr04
 //!
 //! Async `no_std` driver for the HC-SR04 / HC-SR04P ultrasonic distance sensor.
 //!
@@ -16,7 +16,7 @@
 pub mod error;
 pub use error::HcSr04Error;
 
-use hazard3_time::{Duration, Instant, Timer};
+use hasard_time::{Duration, Instant, Timer};
 use embedded_hal::digital::{InputPin, OutputPin};
 
 /// Driver for the HC-SR04P.
